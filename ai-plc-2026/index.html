@@ -204,6 +204,13 @@
   }
   footer .sep{opacity:.5;margin:0 8px;}
 
+
+  /* stroke reinforcement: keeps headings strong even when the webfont is unavailable */
+  h1{-webkit-text-stroke:0.75px rgba(110,45,8,.55);}
+  .sub{-webkit-text-stroke:0.4px #3b2c1c;}
+  .section-head h2,.card h3,.letter p strong{-webkit-text-stroke:0.3px currentColor;}
+  .banner h2{-webkit-text-stroke:0.55px rgba(255,255,255,.85);}
+  .letter p{-webkit-text-stroke:0.15px currentColor;}
   /* ---------- reveal ---------- */
   .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);}
   .reveal.on{opacity:1;transform:none;}
